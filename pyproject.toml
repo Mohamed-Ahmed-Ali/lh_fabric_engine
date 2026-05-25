@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lh-fabric-engine"
+version = "0.1.0"
+description = "Reusable Microsoft Fabric, Spark, and Delta Lake data engineering framework utilities."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "lh_fabric_engine Contributors" }
+]
+keywords = ["microsoft-fabric", "spark", "delta-lake", "data-engineering", "medallion"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Topic :: Database",
+  "Topic :: Software Development :: Libraries :: Python Modules"
+]
+dependencies = []
+
+[project.optional-dependencies]
+spark = [
+  "pyspark>=3.3"
+]
+delta = [
+  "delta-spark>=2.3"
+]
+all = [
+  "pyspark>=3.3",
+  "delta-spark>=2.3"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+lh_fabric_engine = ["py.typed"]

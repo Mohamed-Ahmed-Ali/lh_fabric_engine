@@ -1,0 +1,10 @@
+
+[all]
+pyspark>=3.3
+delta-spark>=2.3
+
+[delta]
+delta-spark>=2.3
+
+[spark]
+pyspark>=3.3

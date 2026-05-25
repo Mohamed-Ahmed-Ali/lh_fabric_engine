@@ -1,0 +1,24 @@
+Metadata-Version: 2.4
+Name: lh-fabric-engine
+Version: 0.1.0
+Summary: Reusable Microsoft Fabric, Spark, and Delta Lake data engineering framework utilities.
+Author: lh_fabric_engine Contributors
+Keywords: microsoft-fabric,spark,delta-lake,data-engineering,medallion
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: Intended Audience :: Information Technology
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Topic :: Database
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Provides-Extra: spark
+Requires-Dist: pyspark>=3.3; extra == "spark"
+Provides-Extra: delta
+Requires-Dist: delta-spark>=2.3; extra == "delta"
+Provides-Extra: all
+Requires-Dist: pyspark>=3.3; extra == "all"
+Requires-Dist: delta-spark>=2.3; extra == "all"
